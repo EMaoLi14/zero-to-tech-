@@ -1,0 +1,41 @@
+# ========== Node / NPM ==========
+/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# ========== Vite / 打包输出 ==========
+/dist/
+/build/
+*.local
+
+# ========== IDE 编辑器 ==========
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.sublime-project
+*.sublime-workspace
+
+# ========== 系统垃圾 ==========
+# Windows
+Thumbs.db
+ehthumbs.db
+*.tmp
+*.temp
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ========== 环境变量、密钥！！重点 ==========
+*.env
+*.env.local
+*.env.*.local
+
+# ========== 其他 ==========
+*.bak
+*.backup
+cache/
