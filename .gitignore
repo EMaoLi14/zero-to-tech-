@@ -39,3 +39,7 @@ ehthumbs.db
 *.bak
 *.backup
 cache/
+
+# next.js
+.next/
+out/
