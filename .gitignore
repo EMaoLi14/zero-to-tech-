@@ -35,6 +35,8 @@ ehthumbs.db
 *.env.local
 *.env.*.local
 backend\.venv\
+backend\__pycache__\
+*.pyc
 
 # ========== 其他 ==========
 *.bak
@@ -44,3 +46,4 @@ cache/
 # next.js
 .next/
 out/
+
