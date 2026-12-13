@@ -34,6 +34,7 @@ ehthumbs.db
 *.env
 *.env.local
 *.env.*.local
+backend\.venv\
 
 # ========== 其他 ==========
 *.bak
