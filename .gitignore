@@ -34,10 +34,11 @@ ehthumbs.db
 *.env
 *.env.local
 *.env.*.local
-backend\.venv\
-backend\__pycache__\
+backend/.venv/
+backend/__pycache__/
 *.pyc
-backend\*.db
+backend/*.db
+backend/history.db
 
 # ========== 其他 ==========
 *.bak
